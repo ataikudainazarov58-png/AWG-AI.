@@ -1,0 +1,4 @@
+Flask>=3.0,<4
+pyTelegramBotAPI>=4.26,<5
+google-genai>=3.8.0,<4
+gunicorn>=23,<24
